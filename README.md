@@ -1,4 +1,3 @@
-<img src="https://raw.githubusercontent.com/heydrdev/devtools/main/emojis/telegram/fire.gif" height="30" width="30" align="center"/>Currently working on [Omega runner](https://www.omegaxrunner.xyz/) and getting into web3 <img src="https://raw.githubusercontent.com/heydrdev/devtools/main/emojis/telegram/fire.gif" height="30" width="30" align="center"/>
 
 <!--
 **marekSurak/marekSurak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
